@@ -19,10 +19,23 @@
     <meta name="twitter:description" content="This is my hosting ground domain for things by ErrorOliver." />
     <!--<meta name="twitter:image" content="https://example.com/preview.jpg"/>-->
     <style>
-    img {
+    :root {
+      --icon-size: 16px;            /* desktop */
+    }
+
+    /* Mobile / touch devices */
+    @media (max-width: 768px), (pointer: coarse) {
+      :root {
+        --icon-size: 32px;          /* mobile size */
+      }
+    }
+
+    img.icon {
+      width: var(--icon-size);
+      height: var(--icon-size);
       image-rendering: pixelated;
       image-rendering: crisp-edges;
-      -ms-interpolation-mode: nearest-neighbor; /* older Internet Explorer */
+      -ms-interpolation-mode: nearest-neighbor;
     }
     </style>
 </head>
@@ -35,13 +48,13 @@
     <hr>
     <a>Things I host:</a>
     <ul>
-      <li><img src="https://velocity.ixchats.site/favicon.ico" width="16" height="16"> <a href="https://velocity.ixchats.site">Velocity (Skype revival)</a></li>
-      <li><img src="https://falcord.ixchats.site/favicon.ico" width="16" height="16"> <a href="https://falcord.ixchats.site">Falcord (Discord 2015-2018 revival)</a></li>
-      <li><img src="https://bittube.ixchats.site/favicon.ico" width="16" height="16"> <a href="https://bittube.ixchats.site">Bittube (YouTube 2009 revival)</a></li>
-      <li><img src="https://blurbleplus.ixchats.site/favicon.ico" width="16" height="16"> <a href="https://blurbleplus.ixchats.site">Blurble+ (Google+ revival)</a></li>
-      <li><img src="https://blitted.ixchats.site/favicon.ico" width="16" height="16"> <a href="https://blitted.ixchats.site">Blitted (Reddit revival)</a></li>
-      <li><img src="https://blitter.ixchats.site/favicon.ico" width="16" height="16"> <a href="https://blitter.ixchats.site">Blitter (Twitter revival)</a></li>
-      <li><img src="https://peamo-network.ixchats.site/favicon.ico" width="16" height="16"> <a href="https://peamo-network.ixchats.site">Peamo Network (Nintendo Network revival) <b>(Not recommended to use in it's current state)</b></a></li>
+      <li><img class="icon" src="https://velocity.ixchats.site/favicon.ico"> <a href="https://velocity.ixchats.site">Velocity (Skype revival)</a></li>
+      <li><img class="icon" src="https://falcord.ixchats.site/favicon.ico"> <a href="https://falcord.ixchats.site">Falcord (Discord 2015-2018 revival)</a></li>
+      <li><img class="icon" src="https://bittube.ixchats.site/favicon.ico"> <a href="https://bittube.ixchats.site">Bittube (YouTube 2009 revival)</a></li>
+      <li><img class="icon" src="https://blurbleplus.ixchats.site/favicon.ico"> <a href="https://blurbleplus.ixchats.site">Blurble+ (Google+ revival)</a></li>
+      <li><img class="icon" src="https://blitted.ixchats.site/favicon.ico"> <a href="https://blitted.ixchats.site">Blitted (Reddit revival)</a></li>
+      <li><img class="icon" src="https://blitter.ixchats.site/favicon.ico"> <a href="https://blitter.ixchats.site">Blitter (Twitter revival)</a></li>
+      <li><img class="icon" src="https://peamo-network.ixchats.site/favicon.ico"> <a href="https://peamo-network.ixchats.site">Peamo Network (Nintendo Network revival) <b>(Not recommended to use in it's current state)</b></a></li>
       <li><a href="https://aprailway.ixchats.site">Alphaplace Railway Map <b>(Offline, may bring back up in the future)</b></a></li>
       <li><a href="https://y2dl.ixchats.site">Y2Downloader (A YouTube downloader, the brother of Y2mate.) - <b>Offline</b></a></li>
       <li><img src="https://lightshow-rush.ixchats.site/assets/images/Default%20Ball.svg"> <a href="https://lightshow-rush.ixchats.site">Lightshow RUSH! <b>(Planning to update someday)</b></a></li>
